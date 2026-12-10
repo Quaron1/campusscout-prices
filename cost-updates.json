@@ -1,0 +1,110 @@
+{
+  "updated": "2026-12-10",
+  "schools": {
+    "sjsu": {
+      "name": "San José State University",
+      "tuition": 9553,
+      "coa": 37735,
+      "housingCost": 22912,
+      "deadline": "2026-11-30"
+    },
+    "sfsu": {
+      "name": "San Francisco State University",
+      "tuition": 8820,
+      "coa": 38238,
+      "housingCost": 23890,
+      "deadline": null
+    },
+    "sdsu": {
+      "name": "San Diego State University",
+      "tuition": 9780,
+      "coa": 36432,
+      "housingCost": 24749,
+      "deadline": "2026-11-30"
+    },
+    "csulb": {
+      "name": "Cal State Long Beach",
+      "tuition": 8748,
+      "coa": 34462,
+      "housingCost": 18554,
+      "deadline": "2026-11-30"
+    },
+    "sacstate": {
+      "name": "Sacramento State",
+      "tuition": 9656,
+      "coa": 36444,
+      "housingCost": 20212,
+      "deadline": "2027-01-15"
+    },
+    "calstatela": {
+      "name": "Cal State LA",
+      "tuition": 7932,
+      "coa": 38500,
+      "housingCost": 20526,
+      "deadline": "2027-01-15"
+    },
+    "calpoly": {
+      "name": "Cal Poly San Luis Obispo",
+      "tuition": 14682,
+      "coa": 40304,
+      "housingCost": 19443,
+      "deadline": "2026-11-30"
+    },
+    "berkeley": {
+      "name": "UC Berkeley",
+      "tuition": 18214,
+      "coa": 54674,
+      "housingCost": 23885,
+      "deadline": "2026-11-30"
+    },
+    "ucla": {
+      "name": "UCLA",
+      "tuition": 16430,
+      "coa": 45500,
+      "housingCost": 19867,
+      "deadline": "2026-11-30"
+    },
+    "ucdavis": {
+      "name": "UC Davis",
+      "tuition": 18077,
+      "coa": 49009,
+      "housingCost": 22252,
+      "deadline": "2026-11-30"
+    },
+    "stanford": {
+      "name": "Stanford University",
+      "tuition": 69315,
+      "coa": 97545,
+      "housingCost": 22944,
+      "deadline": "2027-01-05"
+    },
+    "usc": {
+      "name": "University of Southern California",
+      "tuition": 77336,
+      "coa": 103162,
+      "housingCost": 21952,
+      "deadline": "2027-01-10"
+    },
+    "scu": {
+      "name": "Santa Clara University",
+      "tuition": 65736,
+      "coa": 92556,
+      "housingCost": 20094,
+      "deadline": "2027-01-07"
+    },
+    "deanza": {
+      "name": "De Anza College",
+      "tuition": 1617,
+      "coa": 32175,
+      "housingCost": null,
+      "deadline": null
+    },
+    "sfbu": {
+      "name": "San Francisco Bay University",
+      "tuition": 10810,
+      "coa": 25995,
+      "housingCost": 8000,
+      "deadline": "2027-02-15"
+    }
+  }
+}
